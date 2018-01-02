@@ -110,9 +110,9 @@ dev分支开发完成后，合并到master分支。
 合并到master分支后，基于master分支新建生产分支1.9.6和开发分支1.9.6-dev。  
 然后将生产分支的代码部署到线上服务器，部署过程主要有以下工作步骤：
 
-* 通过ftp工具（例如bcompare）上传代码到线上服务器的新目录，例如：zmd-1.9.6
+* 通过ftp工具（例如bcompare）上传代码到线上服务器的新目录，例如：testlist-1.9.6
 * 修改代码里的配置文件，例如：Application/Common/Conf/config.php 里的数据库配置
-* 删除upload目录，并新建符号链接到zmd-upload：**rm -rf upload && ln -s ../testlist-upload upload**
+* 删除upload目录，并新建符号链接到testlist-upload：**rm -rf upload && ln -s ../testlist-upload upload**
 * 新建Nginx服务配置，在 /usr/local/nginx/conf/vhost/api.test.cn.conf 里复制一个端口号为8195的
 * 修改端口号为8196，修改web根路径为 testlist-1.9.6/API，修改日志文件的文件名版本号为1.9.6
 * 修改Nginx服务配置，在上述文件里找到端口号为80和443的
