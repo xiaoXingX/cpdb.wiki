@@ -24,49 +24,49 @@
 ```conf
 server {
     listen 8191;
-    server_name     api.zhimadi.cn;
+    server_name     api.test.cn;
     root            /home/wwwroot/testlist-1.9.1/API;
     access_log      /home/wwwlogs/testlist-api-1.9.1-access.log;
     error_log       /home/wwwlogs/testlist-api-1.9.1-error.log;
 }
 server {
     listen 8192;
-    server_name     api.zhimadi.cn;
+    server_name     api.test.cn;
     root            /home/wwwroot/testlist-1.9.2/API;
     access_log      /home/wwwlogs/testlist-api-1.9.2-access.log;
     error_log       /home/wwwlogs/testlist-api-1.9.2-error.log;
 }
 server {
     listen 8193;
-    server_name     api.zhimadi.cn;
+    server_name     api.test.cn;
     root            /home/wwwroot/testlist-1.9.3/API;
     access_log      /home/wwwlogs/testlist-api-1.9.3-access.log;
     error_log       /home/wwwlogs/testlist-api-1.9.3-error.log;
 }
 server {
     listen 8194;
-    server_name     api.zhimadi.cn;
+    server_name     api.test.cn;
     root            /home/wwwroot/testlist-1.9.4/API;
     access_log      /home/wwwlogs/testlist-api-1.9.4-access.log;
     error_log       /home/wwwlogs/testlist-api-1.9.4-error.log;
 }
 server {
     listen 8195;
-    server_name     api.zhimadi.cn;
+    server_name     api.test.cn;
     root            /home/wwwroot/testlist-1.9.5/API;
     access_log      /home/wwwlogs/testlist-api-1.9.5-access.log;
     error_log       /home/wwwlogs/testlist-api-1.9.5-error.log;
 }
 server {
     listen 8196;
-    server_name     api.zhimadi.cn;
+    server_name     api.test.cn;
     root            /home/wwwroot/testlist-1.9.6/API;
     access_log      /home/wwwlogs/testlist-api-1.9.6-access.log;
     error_log       /home/wwwlogs/testlist-api-1.9.6-error.log;
 }
 server {
     listen 80;
-    server_name     api.zhimadi.cn;
+    server_name     api.test.cn;
     root            /home/wwwroot/testlist/API;
     access_log      /home/wwwlogs/testlist-api-access.log;
     error_log       /home/wwwlogs/testlist-api-error.log;
@@ -113,7 +113,7 @@ dev分支开发完成后，合并到master分支。
 * 通过ftp工具（例如bcompare）上传代码到线上服务器的新目录，例如：zmd-1.9.6
 * 修改代码里的配置文件，例如：Application/Common/Conf/config.php 里的数据库配置
 * 删除upload目录，并新建符号链接到zmd-upload：**rm -rf upload && ln -s ../testlist-upload upload**
-* 新建Nginx服务配置，在 /usr/local/nginx/conf/vhost/api.zhimadi.cn.conf 里复制一个端口号为8195的
+* 新建Nginx服务配置，在 /usr/local/nginx/conf/vhost/api.test.cn.conf 里复制一个端口号为8195的
 * 修改端口号为8196，修改web根路径为 testlist-1.9.6/API，修改日志文件的文件名版本号为1.9.6
 * 修改Nginx服务配置，在上述文件里找到端口号为80和443的
 * 复制一个1.9.5相关的版本号判断，改为1.9.6的版本号判断，同时修改$version\_port的初始值为8196
